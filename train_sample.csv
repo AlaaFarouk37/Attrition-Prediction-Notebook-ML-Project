@@ -1,0 +1,501 @@
+,Employee ID,Age,Gender,Years at Company,Job Role,Monthly Income,Work-Life Balance,Job Satisfaction,Performance Rating,Number of Promotions,Overtime,Distance from Home,Education Level,Marital Status,Number of Dependents,Job Level,Company Size,Company Tenure,Remote Work,Leadership Opportunities,Innovation Opportunities,Company Reputation,Employee Recognition,Attrition
+0,8410,31,Male,19,Education,5390,Excellent,Medium,Average,2,No,22,Associate Degree,Married,0,Mid,Medium,89,No,No,No,Excellent,Medium,Stayed
+1,64756,59,Female,4,Media,5534,Poor,High,Low,3,No,21,Master’s Degree,Divorced,3,Mid,Medium,21,No,No,No,Fair,Low,Stayed
+2,30257,24,Female,10,Healthcare,8159,Good,High,Low,0,No,11,Bachelor’s Degree,Married,3,Mid,Medium,74,No,No,No,Poor,Low,Stayed
+3,65791,36,Female,7,Education,3989,Good,High,High,1,No,27,High School,Single,2,Mid,Small,50,Yes,No,No,Good,Medium,Stayed
+4,65026,56,Male,41,Education,4821,Fair,Very High,Average,0,Yes,71,High School,Divorced,0,Senior,Medium,68,No,No,No,Fair,Medium,Stayed
+5,24368,38,Female,3,Technology,9977,Fair,High,Below Average,3,No,37,Bachelor’s Degree,Married,0,Mid,Medium,47,No,No,Yes,Fair,High,Left
+6,64970,47,Male,23,Education,3681,Fair,High,High,1,Yes,75,High School,Divorced,3,Entry,Small,93,No,No,No,Good,Medium,Left
+7,36999,48,Male,16,Finance,11223,Excellent,Very High,High,2,No,5,Master’s Degree,Married,4,Entry,Medium,88,No,No,No,Excellent,Low,Stayed
+8,32714,57,Male,44,Education,3773,Good,Medium,High,1,Yes,39,High School,Married,4,Entry,Medium,75,No,No,No,Fair,Medium,Stayed
+9,15944,24,Female,1,Healthcare,7319,Poor,High,Average,1,Yes,57,PhD,Single,4,Entry,Large,45,No,No,Yes,Good,Low,Left
+10,29972,30,Female,12,Education,5443,Good,High,Average,1,No,51,High School,Single,1,Entry,Small,17,No,No,No,Good,Medium,Left
+11,9063,29,Female,6,Healthcare,8950,Poor,Medium,Low,2,No,26,Master’s Degree,Single,0,Mid,Medium,38,No,No,No,Poor,Medium,Left
+12,21896,47,Female,38,Technology,9039,Fair,Very High,High,1,No,78,Associate Degree,Married,0,Entry,Small,68,No,No,No,Good,Low,Left
+13,28098,31,Male,22,Healthcare,8090,Fair,Medium,High,4,Yes,30,Associate Degree,Divorced,2,Mid,Small,84,No,No,No,Good,Medium,Stayed
+14,22068,40,Female,30,Technology,6350,Good,High,Average,0,No,98,High School,Single,0,Senior,Large,96,No,No,No,Good,High,Stayed
+15,17696,40,Female,4,Finance,5176,Poor,High,Average,0,No,48,High School,Single,0,Entry,Small,21,Yes,No,No,Good,High,Left
+16,55668,19,Female,9,Technology,8242,Excellent,Medium,Average,2,Yes,17,High School,Single,3,Mid,Small,63,No,No,No,Fair,High,Left
+17,19288,33,Female,1,Finance,8733,Good,High,Below Average,1,Yes,86,High School,Single,0,Mid,Small,19,No,No,No,Good,Low,Stayed
+18,17034,49,Female,37,Media,6252,Fair,High,High,2,No,60,Bachelor’s Degree,Divorced,4,Senior,Medium,70,No,No,No,Good,High,Stayed
+19,9697,29,Male,9,Healthcare,7538,Fair,Medium,Average,0,No,10,Bachelor’s Degree,Married,0,Senior,Small,76,No,No,No,Good,High,Stayed
+20,17209,51,Female,41,Finance,8733,Good,High,Average,2,Yes,18,Master’s Degree,Divorced,3,Mid,Small,72,No,No,No,Good,High,Stayed
+21,45399,57,Female,33,Healthcare,8201,Good,Very High,Average,0,No,95,PhD,Married,1,Mid,Medium,95,No,No,No,Fair,Medium,Stayed
+22,58984,39,Female,1,Finance,8079,Excellent,High,High,1,No,23,Master’s Degree,Single,0,Entry,Medium,20,No,No,No,Poor,Low,Left
+23,24208,36,Male,13,Media,5874,Fair,High,Average,0,No,16,High School,Single,1,Mid,Medium,40,No,No,No,Good,High,Left
+24,14291,54,Male,5,Education,4656,Good,Medium,Average,0,Yes,63,High School,Single,0,Mid,Medium,60,No,No,No,Good,Low,Left
+25,20748,48,Male,9,Education,4987,Fair,High,Average,1,No,92,Associate Degree,Divorced,0,Entry,Medium,23,No,No,Yes,Good,Medium,Left
+26,13394,23,Male,13,Technology,12507,Fair,High,High,0,No,86,High School,Single,1,Mid,Medium,83,No,No,Yes,Good,Low,Stayed
+27,65251,45,Female,21,Healthcare,7571,Good,Very High,Average,1,Yes,30,Associate Degree,Married,1,Entry,Small,67,Yes,No,No,Fair,Medium,Stayed
+28,6885,48,Male,32,Education,3535,Good,Medium,Average,0,Yes,48,Bachelor’s Degree,Married,0,Senior,Medium,84,No,No,No,Good,Low,Stayed
+29,68576,45,Female,34,Finance,8330,Excellent,High,Average,0,Yes,58,Bachelor’s Degree,Married,4,Mid,Medium,91,Yes,No,No,Good,High,Stayed
+30,69149,24,Male,11,Healthcare,6334,Good,High,Average,0,Yes,55,Bachelor’s Degree,Divorced,2,Senior,Small,28,No,No,Yes,Good,Medium,Stayed
+31,61864,42,Male,1,Technology,8874,Good,Medium,Average,1,No,31,Associate Degree,Divorced,2,Entry,Small,27,No,No,No,Poor,Very High,Stayed
+32,29641,53,Male,44,Healthcare,7364,Poor,Medium,Average,1,No,92,Associate Degree,Married,0,Mid,Small,55,No,Yes,No,Good,High,Left
+33,65586,39,Male,22,Finance,5556,Good,High,Average,0,No,16,Associate Degree,Married,0,Entry,Medium,28,No,No,No,Excellent,Low,Left
+34,15737,37,Male,2,Technology,9293,Good,High,Below Average,0,No,55,Bachelor’s Degree,Married,0,Mid,Small,54,No,No,Yes,Fair,Low,Stayed
+35,51448,37,Male,6,Finance,7701,Fair,High,Below Average,0,Yes,32,High School,Married,1,Entry,Medium,71,No,Yes,Yes,Good,Low,Stayed
+36,12259,31,Male,18,Media,5105,Poor,Low,Average,2,No,82,Bachelor’s Degree,Single,2,Senior,Small,46,No,No,Yes,Excellent,Very High,Left
+37,8881,37,Male,9,Healthcare,8632,Fair,High,Average,2,No,8,Master’s Degree,Divorced,2,Senior,Medium,86,Yes,No,No,Poor,High,Stayed
+38,17543,45,Female,27,Media,5315,Good,High,Average,2,Yes,74,Associate Degree,Married,4,Entry,Small,70,No,No,Yes,Poor,Low,Stayed
+39,74472,57,Female,23,Media,5938,Excellent,Very High,Average,2,Yes,3,Master’s Degree,Divorced,3,Mid,Medium,47,No,No,No,Good,Medium,Stayed
+40,64075,42,Female,2,Media,6213,Fair,High,Average,0,No,5,Bachelor’s Degree,Single,4,Entry,Small,69,No,No,No,Good,Medium,Left
+41,54804,31,Female,17,Media,5956,Fair,Low,Average,0,No,76,Bachelor’s Degree,Divorced,4,Entry,Small,27,No,No,No,Good,Low,Left
+42,24350,56,Female,22,Media,6605,Excellent,High,Below Average,2,Yes,47,Bachelor’s Degree,Married,2,Mid,Medium,74,No,No,No,Good,Low,Stayed
+43,72189,34,Male,12,Finance,8274,Good,Very High,Below Average,0,Yes,67,Bachelor’s Degree,Single,1,Entry,Medium,36,No,No,No,Poor,Low,Left
+44,36437,56,Male,7,Technology,9878,Good,Very High,Average,2,No,58,Master’s Degree,Single,1,Entry,Small,22,No,No,No,Good,Low,Left
+45,34857,47,Female,36,Technology,8442,Fair,Low,High,1,No,84,Associate Degree,Single,0,Entry,Medium,67,Yes,No,No,Poor,Low,Left
+46,26304,25,Female,2,Healthcare,6690,Fair,Low,High,0,Yes,14,Associate Degree,Married,2,Entry,Medium,25,Yes,No,No,Good,Medium,Stayed
+47,33177,25,Female,3,Healthcare,8397,Excellent,High,Below Average,0,Yes,36,Bachelor’s Degree,Married,3,Entry,Small,49,Yes,No,No,Poor,Low,Stayed
+48,70003,36,Male,8,Technology,9775,Fair,High,Average,1,Yes,79,Bachelor’s Degree,Single,1,Mid,Medium,61,No,No,Yes,Good,High,Left
+49,63046,41,Male,28,Media,5586,Good,High,Average,0,No,52,Associate Degree,Married,0,Entry,Small,103,No,No,No,Good,Medium,Stayed
+50,30924,55,Female,6,Healthcare,9355,Fair,Very High,Average,0,Yes,44,Bachelor’s Degree,Married,3,Senior,Small,64,No,No,Yes,Poor,High,Left
+51,5254,48,Female,18,Technology,7976,Fair,High,High,0,Yes,32,High School,Single,2,Mid,Small,71,No,No,No,Good,Medium,Left
+52,33430,21,Male,11,Media,6356,Poor,High,Average,0,No,89,Associate Degree,Married,0,Senior,Medium,12,No,No,No,Good,High,Stayed
+53,67450,34,Male,21,Media,5967,Fair,Low,Average,1,No,39,Bachelor’s Degree,Married,0,Mid,Small,39,Yes,No,No,Good,Medium,Stayed
+54,66579,28,Female,12,Technology,10111,Fair,Medium,Average,2,No,37,High School,Married,3,Mid,Small,33,No,No,No,Good,Low,Stayed
+55,54104,26,Male,3,Finance,8673,Excellent,High,Average,0,No,64,Associate Degree,Single,1,Entry,Large,57,No,No,Yes,Good,Medium,Left
+56,18361,47,Male,22,Education,5040,Fair,Very High,Low,3,Yes,7,High School,Married,0,Mid,Medium,58,Yes,No,No,Good,Low,Stayed
+57,4098,30,Female,22,Technology,9894,Poor,Low,Average,1,No,87,Associate Degree,Single,2,Entry,Small,65,Yes,No,No,Excellent,Medium,Left
+58,27742,24,Male,13,Technology,6785,Good,High,Average,0,No,24,Bachelor’s Degree,Single,3,Senior,Small,57,No,No,Yes,Fair,High,Left
+59,1591,23,Female,2,Finance,7368,Fair,Very High,Below Average,0,No,15,Master’s Degree,Married,3,Senior,Small,17,No,No,Yes,Good,High,Stayed
+60,27451,52,Male,34,Media,5154,Fair,Medium,Average,0,Yes,16,High School,Single,2,Mid,Small,83,No,No,No,Fair,Medium,Left
+61,58305,51,Male,16,Healthcare,8407,Good,Very High,Average,1,No,63,Bachelor’s Degree,Single,1,Entry,Small,66,No,No,No,Good,Low,Left
+62,19684,50,Male,21,Education,4195,Good,Very High,Average,2,Yes,76,Bachelor’s Degree,Married,2,Entry,Small,100,Yes,No,No,Good,Very High,Stayed
+63,9392,45,Male,6,Education,4451,Fair,High,Average,0,No,81,High School,Married,2,Entry,Large,65,No,No,No,Fair,Medium,Stayed
+64,18598,31,Female,11,Technology,10122,Fair,High,Average,2,No,58,Bachelor’s Degree,Married,0,Senior,Small,62,Yes,No,No,Poor,Low,Stayed
+65,70231,50,Male,35,Finance,7303,Good,High,Below Average,1,Yes,48,High School,Married,1,Entry,Medium,84,Yes,No,Yes,Poor,High,Stayed
+66,65665,29,Male,8,Finance,7946,Poor,Very High,Average,0,No,75,Associate Degree,Single,1,Mid,Medium,17,No,Yes,No,Poor,High,Left
+67,64242,27,Male,14,Finance,6026,Poor,High,Below Average,0,Yes,30,Bachelor’s Degree,Single,2,Mid,Large,20,No,No,No,Good,High,Left
+68,23287,48,Male,1,Technology,10135,Poor,High,Low,0,Yes,13,Bachelor’s Degree,Single,3,Entry,Small,72,No,No,No,Good,Medium,Left
+69,12556,47,Male,24,Healthcare,8631,Fair,Very High,High,0,No,35,Bachelor’s Degree,Married,3,Senior,Medium,89,No,No,No,Poor,Low,Stayed
+70,68364,41,Female,11,Education,4431,Poor,Very High,High,0,No,8,Associate Degree,Married,2,Senior,Medium,80,No,No,No,Excellent,Low,Left
+71,31457,53,Female,2,Education,3598,Good,High,Average,0,Yes,98,Associate Degree,Single,1,Entry,Large,69,No,No,Yes,Fair,Medium,Left
+72,14169,37,Female,2,Healthcare,7949,Excellent,Medium,Average,0,No,95,High School,Married,5,Entry,Large,6,Yes,No,No,Excellent,Low,Stayed
+73,43193,21,Female,10,Healthcare,7967,Fair,High,Average,0,No,44,Master’s Degree,Single,1,Senior,Large,64,No,No,No,Fair,High,Stayed
+74,67257,53,Female,23,Healthcare,8876,Fair,Low,Average,2,Yes,68,High School,Married,3,Entry,Medium,78,No,No,Yes,Good,High,Left
+75,52985,45,Female,28,Media,6628,Good,High,Average,0,Yes,56,Bachelor’s Degree,Married,3,Senior,Medium,30,No,No,No,Fair,Low,Left
+76,31826,49,Male,9,Healthcare,8340,Good,High,High,1,No,73,Bachelor’s Degree,Single,0,Entry,Large,77,No,No,No,Fair,Low,Left
+77,64500,37,Male,22,Finance,10080,Poor,High,Average,0,No,21,Bachelor’s Degree,Married,1,Mid,Medium,69,No,No,No,Good,Medium,Left
+78,24841,39,Male,9,Finance,8860,Good,Medium,Below Average,0,Yes,26,Bachelor’s Degree,Married,1,Mid,Medium,61,No,No,No,Fair,Medium,Left
+79,62882,27,Male,17,Media,5678,Fair,High,Average,2,No,41,Bachelor’s Degree,Married,2,Mid,Medium,54,No,No,No,Good,Low,Stayed
+80,7424,58,Male,14,Technology,8683,Poor,High,Average,2,No,34,Bachelor’s Degree,Divorced,0,Senior,Large,87,Yes,Yes,Yes,Good,Low,Stayed
+81,9870,49,Female,2,Education,4042,Good,High,Below Average,0,No,29,Associate Degree,Divorced,2,Entry,Medium,58,No,No,No,Good,High,Left
+82,6688,54,Male,24,Technology,9737,Poor,Medium,Below Average,0,No,8,Bachelor’s Degree,Married,0,Entry,Medium,88,Yes,No,No,Fair,Low,Stayed
+83,3625,38,Male,18,Education,5246,Good,High,High,0,Yes,84,Master’s Degree,Divorced,2,Mid,Medium,20,No,No,No,Good,Low,Left
+84,66157,19,Female,1,Finance,10141,Good,High,Average,1,No,19,Bachelor’s Degree,Single,1,Entry,Large,41,No,No,Yes,Fair,Medium,Left
+85,46550,43,Male,34,Technology,9033,Good,High,Below Average,1,No,50,High School,Married,1,Entry,Medium,97,No,No,No,Poor,Medium,Stayed
+86,60485,30,Male,10,Media,5397,Excellent,Low,Average,1,Yes,68,Bachelor’s Degree,Married,0,Entry,Large,75,No,No,No,Poor,Low,Left
+87,26078,31,Male,19,Healthcare,6135,Good,High,High,0,No,41,PhD,Single,0,Entry,Medium,88,No,No,No,Good,Medium,Stayed
+88,13319,47,Male,28,Healthcare,7063,Poor,Very High,Below Average,0,No,62,Associate Degree,Married,0,Senior,Medium,49,No,No,Yes,Good,Medium,Stayed
+89,65739,58,Female,40,Media,6940,Good,High,High,0,No,49,Bachelor’s Degree,Married,1,Senior,Large,67,Yes,No,No,Poor,Medium,Stayed
+90,43732,40,Male,17,Education,4733,Poor,High,Below Average,1,No,69,PhD,Married,4,Entry,Small,60,No,No,No,Excellent,Medium,Stayed
+91,45545,35,Male,17,Healthcare,7625,Good,High,High,0,No,26,Bachelor’s Degree,Married,0,Mid,Large,31,No,No,No,Good,High,Stayed
+92,72101,31,Female,2,Technology,6640,Fair,Medium,Average,0,No,13,Associate Degree,Divorced,4,Senior,Large,33,No,No,Yes,Good,High,Stayed
+93,46992,31,Male,8,Technology,7287,Excellent,Medium,High,2,Yes,33,Master’s Degree,Single,0,Entry,Small,69,No,No,Yes,Excellent,Medium,Stayed
+94,54577,40,Male,5,Healthcare,6993,Fair,Medium,Average,0,Yes,57,High School,Single,0,Entry,Large,75,No,No,No,Fair,Low,Left
+95,23371,49,Female,22,Finance,12041,Excellent,High,Low,0,No,62,PhD,Single,6,Mid,Small,23,No,No,Yes,Good,Low,Stayed
+96,41178,33,Female,1,Finance,6534,Fair,Low,Average,1,No,21,Master’s Degree,Single,4,Entry,Small,12,No,No,No,Good,Medium,Left
+97,17004,52,Male,15,Healthcare,7529,Good,Medium,Average,0,No,61,Bachelor’s Degree,Married,5,Entry,Large,34,No,No,No,Good,Very High,Stayed
+98,18068,51,Male,12,Finance,4421,Good,High,Average,1,No,62,Master’s Degree,Single,0,Entry,Medium,14,Yes,No,No,Good,High,Stayed
+99,19252,27,Female,11,Technology,9197,Good,High,High,0,Yes,53,High School,Married,2,Senior,Large,35,No,No,No,Good,Medium,Stayed
+100,65212,58,Male,6,Healthcare,8762,Fair,High,High,0,Yes,72,Bachelor’s Degree,Married,0,Entry,Small,38,No,No,No,Good,Medium,Left
+101,36263,42,Female,7,Technology,8744,Good,Medium,High,1,Yes,41,High School,Single,3,Entry,Small,71,Yes,No,Yes,Good,Medium,Left
+102,23691,26,Male,3,Healthcare,7406,Good,Low,Low,3,No,91,Associate Degree,Married,0,Entry,Medium,57,Yes,No,No,Poor,Low,Left
+103,20242,37,Female,7,Media,6099,Good,High,High,0,No,19,Bachelor’s Degree,Married,0,Senior,Small,16,Yes,No,No,Excellent,Low,Stayed
+104,52881,55,Male,13,Technology,9626,Good,High,Average,2,No,27,Bachelor’s Degree,Single,0,Senior,Small,81,No,No,Yes,Good,High,Stayed
+105,32705,46,Female,6,Technology,10298,Fair,High,Average,0,No,47,Bachelor’s Degree,Single,0,Entry,Medium,84,No,No,No,Fair,Low,Left
+106,71450,41,Male,2,Technology,8972,Good,Very High,Average,1,No,76,Master’s Degree,Divorced,1,Mid,Large,72,No,No,Yes,Excellent,Low,Left
+107,29475,58,Female,14,Technology,9501,Fair,Medium,Average,1,Yes,56,Bachelor’s Degree,Single,4,Entry,Large,52,No,No,No,Poor,Medium,Left
+108,34465,40,Female,22,Education,4023,Excellent,Very High,Low,0,No,58,Master’s Degree,Married,4,Entry,Medium,55,No,Yes,No,Good,Medium,Left
+109,21012,53,Male,41,Finance,8332,Poor,High,Below Average,0,No,24,Master’s Degree,Single,4,Entry,Medium,47,No,No,No,Good,High,Left
+110,42659,46,Female,9,Education,4237,Fair,Medium,Average,0,Yes,36,Bachelor’s Degree,Married,1,Senior,Large,20,No,No,No,Poor,Medium,Left
+111,47934,45,Male,9,Education,6437,Fair,High,High,1,No,53,Associate Degree,Married,4,Mid,Medium,31,No,No,No,Poor,Medium,Left
+112,71441,56,Male,32,Healthcare,6690,Excellent,Medium,High,1,No,35,High School,Married,1,Entry,Small,80,No,No,No,Fair,Low,Stayed
+113,63893,23,Male,11,Technology,7038,Good,Medium,Average,0,No,74,Associate Degree,Married,0,Entry,Large,55,No,No,No,Fair,Low,Left
+114,29637,55,Male,40,Healthcare,9177,Fair,Low,Below Average,0,No,65,Associate Degree,Single,0,Mid,Medium,106,No,No,No,Excellent,Low,Left
+115,38110,48,Female,19,Technology,8761,Good,High,Below Average,0,No,75,High School,Married,3,Entry,Medium,90,Yes,No,No,Poor,Very High,Stayed
+116,70639,47,Male,24,Media,5428,Excellent,Low,Average,0,Yes,93,Associate Degree,Divorced,1,Entry,Medium,49,No,No,No,Good,Medium,Stayed
+117,8021,26,Female,8,Healthcare,7859,Good,Medium,Average,4,No,44,High School,Married,5,Senior,Small,35,No,No,No,Good,Low,Stayed
+118,28368,21,Male,4,Technology,10298,Good,High,Average,2,No,28,High School,Single,0,Senior,Medium,53,No,No,No,Fair,Low,Left
+119,575,44,Male,13,Healthcare,7430,Good,Low,Average,1,Yes,23,Associate Degree,Married,3,Mid,Medium,73,No,No,No,Good,Low,Stayed
+120,49959,24,Male,2,Education,4573,Fair,High,High,2,Yes,37,Bachelor’s Degree,Married,0,Senior,Small,62,No,No,No,Good,Medium,Stayed
+121,72401,31,Male,13,Technology,9434,Good,Very High,Below Average,0,No,76,Bachelor’s Degree,Married,0,Mid,Medium,83,Yes,No,No,Fair,Low,Stayed
+122,24980,45,Female,24,Finance,4583,Excellent,Very High,High,2,Yes,55,Associate Degree,Married,1,Mid,Medium,62,No,No,No,Good,Medium,Left
+123,11385,19,Male,3,Healthcare,7979,Fair,Medium,Low,1,Yes,46,High School,Married,2,Entry,Medium,27,No,No,Yes,Fair,Medium,Left
+124,4856,59,Female,30,Technology,10166,Excellent,High,Average,1,No,32,Associate Degree,Married,1,Entry,Medium,37,No,No,No,Good,High,Left
+125,14265,50,Male,35,Media,5316,Fair,High,Average,2,No,21,Bachelor’s Degree,Married,0,Mid,Medium,80,Yes,No,No,Good,Medium,Stayed
+126,370,59,Male,45,Technology,10030,Good,Low,Average,2,No,64,High School,Married,3,Mid,Large,52,No,No,No,Poor,Low,Left
+127,25774,54,Male,2,Healthcare,8736,Good,Very High,Average,0,Yes,86,Associate Degree,Single,1,Entry,Small,5,No,No,No,Poor,Low,Left
+128,53105,58,Female,39,Healthcare,6929,Fair,High,High,0,No,56,Associate Degree,Married,3,Entry,Large,76,No,Yes,Yes,Poor,High,Left
+129,40919,21,Male,2,Healthcare,10167,Fair,High,High,0,Yes,54,Associate Degree,Married,2,Mid,Medium,65,No,No,No,Fair,Medium,Left
+130,63135,51,Male,16,Healthcare,9063,Poor,Very High,Average,0,No,9,Associate Degree,Single,1,Mid,Small,90,No,No,Yes,Good,Low,Left
+131,65852,45,Female,20,Healthcare,8926,Excellent,High,Average,4,No,89,High School,Single,1,Senior,Small,80,Yes,No,No,Good,Medium,Stayed
+132,32413,30,Female,15,Education,3204,Good,High,Low,0,No,45,Bachelor’s Degree,Divorced,1,Senior,Small,94,No,Yes,No,Excellent,Low,Stayed
+133,71343,29,Female,11,Finance,9306,Fair,High,Average,0,No,51,Master’s Degree,Single,2,Entry,Large,45,No,No,No,Excellent,Low,Left
+134,27498,59,Male,43,Education,4862,Good,Low,Average,0,No,28,Associate Degree,Married,1,Mid,Small,119,No,No,No,Good,High,Stayed
+135,57482,35,Female,26,Technology,7576,Excellent,High,Low,4,No,81,High School,Married,5,Mid,Small,53,No,No,Yes,Good,Low,Stayed
+136,38163,40,Female,29,Finance,11735,Fair,High,Average,3,No,87,Associate Degree,Divorced,3,Entry,Small,56,No,No,No,Fair,Medium,Stayed
+137,55188,20,Male,2,Media,6453,Excellent,Medium,Average,0,No,51,Associate Degree,Married,0,Entry,Small,62,No,No,No,Good,High,Stayed
+138,43292,50,Male,18,Technology,7359,Good,High,High,1,No,67,Associate Degree,Divorced,2,Entry,Medium,63,No,No,No,Good,Low,Left
+139,72087,44,Male,35,Healthcare,7838,Fair,High,Average,1,No,19,Associate Degree,Married,4,Senior,Small,53,No,No,No,Excellent,High,Stayed
+140,23689,20,Female,3,Technology,10943,Poor,High,Below Average,0,No,62,Associate Degree,Single,0,Entry,Medium,15,No,No,No,Fair,Medium,Left
+141,41073,28,Male,20,Finance,10513,Good,High,Average,0,No,73,Bachelor’s Degree,Married,1,Mid,Medium,94,No,Yes,No,Poor,Medium,Stayed
+142,24229,28,Male,6,Healthcare,6669,Good,Very High,High,0,No,39,PhD,Single,3,Mid,Large,41,No,No,No,Poor,Low,Left
+143,26101,36,Male,17,Technology,8309,Good,High,Average,2,Yes,24,Associate Degree,Single,0,Mid,Large,89,No,No,No,Good,Low,Stayed
+144,18495,40,Male,4,Media,6426,Fair,High,Average,0,No,13,Bachelor’s Degree,Married,1,Entry,Medium,10,No,No,No,Excellent,Medium,Left
+145,70389,56,Female,46,Healthcare,8423,Good,High,High,0,No,96,Master’s Degree,Single,3,Entry,Medium,118,No,No,No,Fair,Medium,Left
+146,13011,47,Male,1,Technology,8723,Good,Very High,High,2,No,73,High School,Married,1,Senior,Small,32,No,No,No,Fair,Low,Stayed
+147,34213,21,Male,13,Healthcare,9152,Poor,High,Average,0,No,60,Bachelor’s Degree,Married,0,Entry,Medium,20,Yes,No,No,Good,Very High,Stayed
+148,1115,18,Female,7,Technology,8546,Poor,Very High,High,0,Yes,94,High School,Single,1,Senior,Small,64,Yes,No,No,Fair,High,Left
+149,68988,22,Female,13,Media,5797,Excellent,Very High,Below Average,0,No,78,PhD,Married,4,Entry,Small,49,Yes,No,No,Good,Medium,Stayed
+150,36546,52,Male,19,Education,3625,Fair,High,Average,1,No,54,High School,Married,2,Mid,Small,32,No,No,No,Good,Low,Stayed
+151,12809,44,Male,36,Finance,8048,Fair,Very High,Average,2,No,72,High School,Single,3,Mid,Medium,57,Yes,No,No,Fair,Medium,Left
+152,46298,42,Male,26,Education,4205,Good,High,Average,1,No,89,Master’s Degree,Single,3,Senior,Medium,39,No,No,No,Fair,High,Stayed
+153,37508,53,Male,41,Education,4373,Fair,High,Average,2,Yes,91,Master’s Degree,Married,4,Mid,Medium,53,No,No,No,Poor,Medium,Left
+154,51580,22,Male,2,Finance,6925,Excellent,High,Average,1,No,79,Associate Degree,Married,2,Senior,Medium,73,Yes,No,No,Fair,Medium,Stayed
+155,43465,50,Male,38,Healthcare,8299,Fair,Low,Low,0,No,28,Bachelor’s Degree,Single,0,Mid,Large,59,No,No,No,Fair,High,Left
+156,36678,56,Female,40,Technology,11556,Good,Medium,Average,2,No,1,PhD,Single,2,Mid,Small,66,No,No,No,Excellent,Medium,Stayed
+157,41684,42,Male,10,Media,5820,Fair,Very High,High,1,Yes,86,High School,Single,2,Senior,Small,82,No,No,Yes,Excellent,High,Left
+158,70584,18,Male,6,Technology,7631,Fair,Low,Below Average,0,No,1,Master’s Degree,Single,3,Entry,Medium,69,No,No,No,Good,Low,Left
+159,19528,39,Male,3,Media,5891,Good,Low,Average,2,Yes,88,High School,Divorced,4,Mid,Small,9,No,No,No,Good,Medium,Left
+160,69121,22,Female,9,Finance,8376,Fair,High,Below Average,3,No,46,High School,Single,1,Mid,Medium,11,No,No,No,Good,Medium,Left
+161,18487,28,Male,3,Media,6185,Fair,High,Average,0,No,51,Associate Degree,Married,0,Mid,Medium,62,No,No,Yes,Fair,Low,Left
+162,20960,47,Female,13,Healthcare,6467,Good,High,Below Average,2,No,25,Bachelor’s Degree,Divorced,2,Entry,Medium,82,No,No,No,Poor,High,Left
+163,4392,56,Female,6,Finance,6954,Good,High,Average,1,No,65,Bachelor’s Degree,Married,2,Entry,Small,17,Yes,No,No,Good,Medium,Left
+164,6112,51,Female,33,Technology,7647,Good,Low,Average,1,Yes,6,High School,Married,1,Mid,Small,44,No,No,No,Fair,Low,Left
+165,40908,55,Female,43,Healthcare,7440,Poor,Medium,High,0,Yes,1,High School,Married,0,Entry,Small,97,Yes,No,No,Good,Medium,Left
+166,53019,56,Male,38,Healthcare,8883,Poor,Low,Average,0,No,69,Master’s Degree,Divorced,3,Mid,Medium,100,No,No,No,Fair,Low,Left
+167,19879,24,Male,8,Education,5652,Good,High,High,0,No,76,High School,Married,1,Senior,Small,23,No,No,No,Fair,Medium,Stayed
+168,63588,26,Male,5,Finance,7376,Fair,High,Average,0,No,70,Bachelor’s Degree,Married,1,Senior,Large,33,No,No,Yes,Poor,Low,Left
+169,58518,52,Male,26,Technology,7306,Good,Low,Average,0,Yes,19,High School,Single,3,Entry,Small,35,Yes,No,No,Fair,Low,Stayed
+170,62060,54,Male,42,Finance,10006,Good,High,Below Average,0,No,75,Master’s Degree,Married,1,Senior,Small,93,No,No,No,Good,Medium,Stayed
+171,1127,45,Male,6,Technology,11421,Poor,High,Average,1,No,18,Bachelor’s Degree,Divorced,4,Mid,Small,27,Yes,No,Yes,Good,Low,Stayed
+172,59154,20,Male,9,Healthcare,8161,Good,Low,Average,0,No,86,Bachelor’s Degree,Single,2,Mid,Medium,35,No,No,No,Good,Medium,Left
+173,37737,51,Male,10,Education,3755,Good,High,Average,0,No,61,High School,Divorced,0,Entry,Medium,26,No,No,No,Good,Medium,Left
+174,8386,51,Male,22,Media,5405,Excellent,Medium,Average,1,No,57,Master’s Degree,Married,3,Entry,Small,27,No,No,No,Fair,Medium,Stayed
+175,45849,59,Male,32,Education,4113,Excellent,High,High,0,Yes,48,Master’s Degree,Single,3,Entry,Medium,82,No,No,No,Good,Low,Left
+176,61853,47,Male,38,Media,6008,Fair,Very High,Average,0,No,12,High School,Married,0,Mid,Small,49,Yes,No,No,Good,Medium,Stayed
+177,37320,58,Male,2,Media,6363,Fair,High,Average,2,No,19,High School,Married,2,Mid,Large,27,No,No,No,Poor,Medium,Stayed
+178,29497,40,Female,27,Media,5980,Good,Medium,High,0,No,35,PhD,Single,2,Mid,Small,52,No,No,No,Good,High,Stayed
+179,3777,45,Female,10,Media,5475,Good,High,Average,0,No,99,High School,Married,0,Mid,Medium,26,No,No,No,Good,Medium,Stayed
+180,62193,38,Female,7,Media,6160,Good,High,Average,2,No,53,Bachelor’s Degree,Married,4,Entry,Medium,24,No,No,No,Good,High,Stayed
+181,50742,29,Male,9,Media,6336,Fair,High,Below Average,1,No,95,Bachelor’s Degree,Married,3,Entry,Medium,79,No,No,Yes,Poor,Low,Left
+182,65915,41,Female,29,Media,6243,Fair,High,Average,0,No,78,Bachelor’s Degree,Married,4,Entry,Medium,55,No,No,Yes,Poor,High,Left
+183,51389,38,Male,14,Media,5733,Excellent,Very High,Average,1,No,12,Bachelor’s Degree,Married,2,Mid,Medium,62,No,No,No,Poor,High,Stayed
+184,48390,51,Female,16,Technology,8988,Good,High,Below Average,1,Yes,94,High School,Married,1,Entry,Small,36,No,No,No,Good,High,Stayed
+185,27698,38,Female,22,Media,5744,Good,Very High,High,1,No,95,Associate Degree,Married,3,Entry,Medium,62,No,No,No,Poor,Low,Left
+186,35432,46,Female,14,Finance,6555,Excellent,High,Average,0,No,4,Master’s Degree,Single,0,Mid,Small,92,Yes,No,No,Good,Low,Stayed
+187,59888,53,Male,23,Technology,7633,Good,Very High,Average,0,No,44,Bachelor’s Degree,Divorced,2,Mid,Medium,91,No,No,No,Fair,Very High,Left
+188,32936,41,Male,26,Education,4724,Good,Very High,Average,1,No,7,Bachelor’s Degree,Single,2,Senior,Medium,80,No,No,No,Poor,Low,Stayed
+189,46731,28,Male,4,Technology,9892,Good,Medium,High,2,No,9,Associate Degree,Single,4,Entry,Medium,20,No,No,No,Good,Very High,Left
+190,5437,34,Male,6,Technology,10220,Good,Low,Below Average,1,Yes,97,Associate Degree,Single,1,Entry,Small,41,Yes,No,No,Good,Very High,Left
+191,38452,33,Male,12,Education,2386,Poor,Medium,Average,1,Yes,73,Bachelor’s Degree,Married,0,Mid,Medium,64,No,No,No,Good,High,Left
+192,1744,38,Male,25,Finance,10903,Good,High,High,2,Yes,29,Associate Degree,Single,0,Senior,Medium,63,No,No,No,Fair,Low,Stayed
+193,13298,52,Male,19,Media,6139,Fair,Very High,Average,2,No,68,Master’s Degree,Divorced,0,Entry,Small,92,No,No,No,Poor,Low,Left
+194,62811,19,Male,11,Education,4410,Fair,High,High,2,Yes,42,Bachelor’s Degree,Single,1,Entry,Medium,25,No,No,No,Good,Medium,Left
+195,21924,46,Male,17,Technology,6977,Excellent,High,Average,0,No,8,Associate Degree,Married,0,Mid,Medium,74,No,No,No,Fair,Very High,Stayed
+196,21668,27,Female,12,Finance,9249,Fair,Low,Average,0,Yes,32,Bachelor’s Degree,Single,0,Entry,Large,22,No,No,No,Poor,Very High,Left
+197,2631,59,Male,40,Healthcare,8328,Good,Very High,High,0,No,46,Associate Degree,Single,0,Entry,Small,44,No,No,Yes,Poor,Low,Left
+198,26369,58,Female,44,Healthcare,8331,Fair,Medium,High,2,No,38,Associate Degree,Divorced,1,Mid,Small,117,No,No,No,Good,Very High,Left
+199,9740,50,Male,42,Technology,7639,Poor,Low,High,0,No,91,High School,Married,0,Entry,Medium,49,No,No,No,Good,High,Left
+200,63053,48,Female,31,Technology,11164,Good,Medium,Average,3,No,72,High School,Single,1,Mid,Medium,74,No,No,No,Poor,Low,Left
+201,10997,57,Male,18,Technology,8580,Fair,Medium,Below Average,1,No,84,Bachelor’s Degree,Single,3,Entry,Medium,60,Yes,No,No,Fair,Medium,Stayed
+202,48313,50,Male,30,Healthcare,8113,Fair,High,High,0,No,19,High School,Single,0,Senior,Medium,78,No,No,No,Good,Low,Stayed
+203,32586,22,Male,5,Healthcare,9117,Good,High,Below Average,0,No,7,Bachelor’s Degree,Single,4,Mid,Small,34,No,No,No,Excellent,Medium,Stayed
+204,48664,28,Male,6,Technology,8571,Poor,Medium,Below Average,0,No,35,Associate Degree,Married,2,Entry,Small,55,No,No,No,Good,High,Left
+205,40055,19,Female,6,Finance,9016,Good,Low,Average,0,No,28,Master’s Degree,Married,1,Entry,Medium,48,No,No,Yes,Good,Low,Left
+206,33249,47,Female,16,Technology,9128,Good,High,High,1,No,90,PhD,Divorced,3,Senior,Small,17,No,No,No,Good,High,Stayed
+207,12148,33,Male,19,Technology,9380,Good,High,Average,1,No,65,PhD,Married,3,Mid,Medium,53,No,No,No,Poor,Low,Stayed
+208,25555,31,Female,14,Technology,8143,Good,Very High,Average,1,Yes,54,Associate Degree,Single,0,Senior,Small,77,No,No,No,Good,Medium,Left
+209,67005,26,Male,5,Healthcare,8268,Good,Medium,Average,4,No,6,Master’s Degree,Single,4,Mid,Large,53,No,No,No,Excellent,Medium,Stayed
+210,32739,51,Male,28,Healthcare,7345,Fair,High,Average,1,No,43,High School,Single,0,Entry,Medium,29,No,No,No,Poor,Low,Left
+211,72993,44,Male,34,Technology,10286,Good,High,Average,1,No,63,High School,Married,4,Entry,Medium,53,Yes,No,No,Excellent,Very High,Stayed
+212,56992,30,Male,20,Education,4281,Good,High,Average,0,No,63,High School,Single,4,Mid,Medium,61,No,No,Yes,Good,Medium,Stayed
+213,39770,55,Male,8,Finance,12985,Fair,Very High,Below Average,2,No,41,Master’s Degree,Married,4,Mid,Medium,22,No,No,No,Fair,Low,Left
+214,11760,33,Male,16,Media,5629,Fair,High,Below Average,0,No,15,Bachelor’s Degree,Single,1,Senior,Medium,46,No,No,No,Fair,Low,Left
+215,10728,27,Male,9,Finance,9279,Good,High,Average,2,No,69,High School,Married,1,Mid,Medium,36,No,No,No,Good,Very High,Stayed
+216,56207,49,Female,41,Technology,8549,Fair,Medium,Below Average,1,No,13,Bachelor’s Degree,Married,0,Entry,Small,60,No,No,No,Good,Low,Left
+217,61041,41,Male,21,Finance,7838,Good,High,Average,2,Yes,99,Associate Degree,Divorced,3,Entry,Large,69,No,No,No,Poor,High,Left
+218,44027,27,Female,2,Media,5196,Excellent,Very High,Below Average,1,No,75,Bachelor’s Degree,Married,1,Mid,Large,18,No,No,No,Poor,Low,Left
+219,44324,22,Female,2,Healthcare,8184,Excellent,High,Below Average,1,No,98,Bachelor’s Degree,Single,6,Entry,Small,79,Yes,No,No,Excellent,Medium,Left
+220,30266,22,Female,8,Education,4522,Good,Medium,Average,0,Yes,18,Master’s Degree,Married,0,Entry,Medium,26,Yes,No,No,Fair,Very High,Stayed
+221,11070,50,Male,36,Education,4911,Good,Medium,Average,1,No,59,Bachelor’s Degree,Married,4,Mid,Small,94,Yes,No,No,Fair,Medium,Stayed
+222,73806,20,Female,8,Finance,8713,Poor,Low,Low,1,No,82,Bachelor’s Degree,Single,0,Mid,Medium,25,No,Yes,No,Good,High,Left
+223,36084,36,Female,9,Healthcare,9055,Excellent,High,Average,0,No,61,Bachelor’s Degree,Divorced,4,Mid,Large,24,Yes,No,Yes,Good,Medium,Stayed
+224,10766,34,Male,10,Finance,8721,Excellent,Low,Average,0,No,76,Associate Degree,Married,0,Entry,Large,11,Yes,No,No,Good,Low,Stayed
+225,69113,38,Male,14,Media,4496,Good,High,Average,3,Yes,76,Bachelor’s Degree,Married,0,Entry,Small,86,No,No,Yes,Poor,Low,Left
+226,39930,20,Female,6,Healthcare,5970,Good,High,Average,1,Yes,54,Associate Degree,Married,2,Entry,Small,27,No,No,No,Good,Low,Left
+227,23154,42,Female,6,Healthcare,7741,Excellent,High,Average,0,No,4,Master’s Degree,Divorced,3,Entry,Small,28,No,No,No,Good,High,Stayed
+228,73725,48,Female,40,Technology,9533,Fair,Medium,Average,1,No,81,PhD,Single,5,Senior,Medium,61,No,No,No,Good,Medium,Stayed
+229,36925,29,Female,15,Education,4738,Good,Very High,Below Average,0,Yes,76,Associate Degree,Single,4,Entry,Large,35,Yes,No,No,Good,Medium,Left
+230,11408,32,Female,6,Media,5879,Good,High,Below Average,0,No,47,PhD,Married,2,Senior,Medium,72,Yes,No,No,Good,Medium,Stayed
+231,57096,26,Male,17,Media,6523,Good,High,High,2,Yes,85,Master’s Degree,Single,3,Entry,Medium,86,Yes,No,Yes,Good,High,Left
+232,41895,48,Female,15,Technology,6837,Fair,High,Average,0,No,36,Bachelor’s Degree,Single,0,Mid,Medium,70,No,No,No,Poor,Medium,Stayed
+233,21808,44,Male,31,Media,6033,Poor,Very High,High,2,No,28,Associate Degree,Married,0,Mid,Large,38,Yes,No,No,Poor,Medium,Stayed
+234,8762,59,Female,45,Finance,8127,Good,High,High,0,Yes,22,Associate Degree,Married,1,Mid,Large,79,No,No,No,Poor,High,Left
+235,49173,25,Female,17,Healthcare,8611,Good,High,Average,0,No,4,Associate Degree,Single,5,Entry,Medium,60,No,No,No,Good,Low,Stayed
+236,31692,43,Male,27,Education,3536,Good,Medium,Average,0,No,48,Associate Degree,Single,3,Entry,Medium,85,Yes,No,No,Excellent,Low,Stayed
+237,68269,25,Female,10,Media,6205,Excellent,Low,Average,0,No,50,Master’s Degree,Single,3,Mid,Medium,74,No,No,No,Poor,Medium,Left
+238,2806,55,Male,33,Education,4831,Good,High,Low,0,Yes,63,High School,Married,5,Senior,Small,50,No,No,No,Poor,Medium,Left
+239,30591,18,Female,9,Media,4764,Excellent,High,Average,1,No,93,Master’s Degree,Married,1,Entry,Large,57,No,No,No,Good,High,Stayed
+240,37357,59,Male,30,Education,5520,Poor,Very High,Average,0,No,50,Bachelor’s Degree,Single,0,Mid,Medium,58,No,No,No,Good,High,Left
+241,49333,40,Female,12,Healthcare,8482,Fair,High,Average,1,No,18,Master’s Degree,Divorced,1,Entry,Large,46,No,No,No,Poor,Medium,Left
+242,29892,22,Female,1,Media,6326,Good,High,Average,0,No,2,Bachelor’s Degree,Married,4,Entry,Medium,79,No,No,No,Good,Medium,Stayed
+243,66517,58,Female,17,Education,4952,Good,High,High,2,No,49,Bachelor’s Degree,Single,1,Mid,Small,28,No,No,No,Excellent,Medium,Left
+244,66253,39,Male,13,Healthcare,8976,Good,High,Below Average,4,No,82,Master’s Degree,Divorced,0,Entry,Medium,25,No,No,No,Good,Medium,Stayed
+245,533,40,Male,29,Education,4592,Poor,Very High,Average,0,Yes,68,Master’s Degree,Single,2,Entry,Medium,72,No,No,No,Good,Low,Left
+246,17365,36,Male,13,Media,6389,Good,High,Average,1,Yes,87,Bachelor’s Degree,Married,5,Mid,Large,64,No,No,No,Good,Medium,Stayed
+247,71666,19,Male,5,Healthcare,8482,Poor,Very High,High,0,No,57,High School,Divorced,5,Senior,Medium,31,No,No,No,Fair,Low,Stayed
+248,73013,20,Female,8,Technology,7412,Excellent,High,Average,1,No,19,Bachelor’s Degree,Single,0,Senior,Large,81,No,No,No,Good,Low,Stayed
+249,65545,45,Male,15,Healthcare,7730,Poor,Very High,High,0,No,81,Master’s Degree,Married,2,Entry,Medium,76,Yes,No,No,Poor,Medium,Stayed
+250,14039,18,Male,10,Media,5842,Good,Medium,High,0,No,84,Associate Degree,Married,0,Senior,Large,21,No,No,Yes,Good,Low,Stayed
+251,26339,32,Female,13,Education,3951,Poor,High,Average,0,No,56,PhD,Single,2,Mid,Medium,82,No,No,No,Good,Low,Left
+252,45072,20,Male,10,Media,5784,Fair,Medium,Average,0,No,1,Bachelor’s Degree,Single,6,Senior,Medium,68,No,No,No,Excellent,Medium,Stayed
+253,47491,33,Female,11,Technology,9415,Fair,High,High,2,Yes,97,Bachelor’s Degree,Single,2,Senior,Large,46,No,No,No,Fair,Medium,Stayed
+254,69251,43,Male,20,Technology,10994,Good,Medium,Average,2,No,7,PhD,Single,3,Entry,Medium,24,No,No,No,Fair,Low,Stayed
+255,41371,32,Female,11,Technology,9305,Fair,High,Below Average,0,Yes,35,Bachelor’s Degree,Single,3,Entry,Large,67,No,No,No,Excellent,Low,Left
+256,28119,37,Male,12,Finance,11806,Poor,High,Average,2,No,50,Associate Degree,Married,4,Entry,Small,76,No,No,No,Good,Low,Stayed
+257,21395,19,Male,8,Media,6113,Good,High,Average,0,No,58,PhD,Single,0,Entry,Large,44,No,No,No,Excellent,High,Stayed
+258,45252,20,Female,12,Technology,9242,Fair,Very High,Below Average,1,No,71,High School,Married,0,Entry,Small,73,No,No,No,Excellent,Low,Left
+259,46811,30,Male,7,Technology,6279,Good,High,Average,2,Yes,90,Associate Degree,Single,2,Entry,Medium,48,No,No,No,Poor,Medium,Left
+260,33046,40,Male,11,Technology,10512,Fair,Very High,High,0,No,74,Associate Degree,Married,2,Senior,Large,66,No,No,No,Good,High,Stayed
+261,62819,34,Male,19,Healthcare,7909,Fair,Low,Average,2,Yes,12,Bachelor’s Degree,Married,3,Mid,Small,48,No,No,Yes,Poor,Low,Left
+262,37344,55,Male,5,Media,5788,Fair,Medium,Average,0,No,63,Master’s Degree,Divorced,1,Senior,Medium,13,No,No,No,Poor,High,Stayed
+263,37884,33,Female,20,Healthcare,7265,Fair,High,High,0,No,40,Bachelor’s Degree,Single,2,Mid,Small,86,No,No,No,Poor,Low,Left
+264,68477,26,Male,18,Finance,10661,Good,Medium,Average,4,No,36,Bachelor’s Degree,Single,3,Entry,Small,45,Yes,No,No,Poor,Low,Stayed
+265,32903,25,Female,7,Education,4811,Good,High,Average,0,No,79,Associate Degree,Divorced,2,Mid,Small,38,No,No,Yes,Poor,High,Left
+266,14566,27,Male,12,Media,5329,Fair,High,High,2,Yes,20,Master’s Degree,Married,3,Mid,Small,35,No,No,Yes,Good,Low,Left
+267,7008,35,Male,25,Healthcare,7153,Excellent,High,High,2,No,63,Bachelor’s Degree,Married,2,Entry,Small,91,No,No,No,Poor,Low,Left
+268,40568,50,Male,40,Education,3043,Good,High,Below Average,0,No,24,Bachelor’s Degree,Married,3,Mid,Medium,102,No,No,No,Poor,Medium,Stayed
+269,18339,50,Male,14,Technology,9495,Good,Medium,Average,2,Yes,96,Associate Degree,Single,0,Entry,Medium,23,Yes,No,No,Good,Medium,Left
+270,53500,58,Male,4,Technology,8151,Good,High,Average,0,No,15,High School,Married,1,Mid,Small,8,Yes,No,No,Good,Low,Stayed
+271,63764,33,Female,22,Healthcare,7714,Fair,Very High,Average,2,No,7,Bachelor’s Degree,Married,2,Senior,Large,83,No,No,Yes,Poor,High,Stayed
+272,4886,20,Male,11,Finance,7628,Poor,Medium,Average,3,No,17,Bachelor’s Degree,Single,1,Entry,Medium,84,No,No,Yes,Good,Low,Stayed
+273,26495,24,Male,9,Technology,8486,Fair,High,Average,0,No,11,High School,Single,0,Senior,Medium,18,Yes,No,No,Good,Medium,Stayed
+274,34214,55,Male,2,Education,3553,Fair,Very High,Average,0,Yes,59,Bachelor’s Degree,Single,2,Entry,Small,28,No,No,No,Good,High,Left
+275,10370,45,Female,33,Healthcare,6063,Good,High,High,0,No,6,Bachelor’s Degree,Single,4,Mid,Medium,84,No,No,Yes,Excellent,Medium,Stayed
+276,67873,50,Male,39,Healthcare,7600,Good,High,Average,0,No,60,Bachelor’s Degree,Single,0,Senior,Small,107,No,Yes,No,Excellent,Low,Stayed
+277,44909,44,Male,1,Education,3288,Excellent,Medium,Average,0,No,10,PhD,Married,4,Mid,Medium,38,No,No,No,Poor,Low,Stayed
+278,34195,59,Male,16,Healthcare,8392,Fair,Medium,Average,1,No,17,Master’s Degree,Married,0,Mid,Medium,26,No,No,No,Good,Very High,Stayed
+279,71455,32,Female,21,Healthcare,7104,Excellent,Low,Below Average,2,No,31,High School,Married,0,Entry,Large,25,No,No,Yes,Fair,Low,Left
+280,51855,33,Female,3,Education,3815,Excellent,Low,High,1,No,6,Bachelor’s Degree,Married,0,Senior,Small,14,Yes,No,No,Good,Low,Stayed
+281,21420,34,Female,18,Education,4328,Excellent,High,Average,0,No,20,Bachelor’s Degree,Single,3,Mid,Small,57,No,No,No,Fair,High,Left
+282,54830,43,Female,23,Finance,6952,Poor,Very High,High,4,Yes,24,High School,Single,0,Mid,Medium,61,Yes,No,Yes,Fair,Very High,Stayed
+283,41286,40,Male,18,Media,6369,Good,Medium,Average,1,No,98,Associate Degree,Married,2,Mid,Medium,45,Yes,No,No,Good,Low,Stayed
+284,21565,22,Male,1,Healthcare,8756,Poor,High,High,1,Yes,55,Bachelor’s Degree,Single,4,Entry,Medium,23,No,No,No,Good,Low,Left
+285,51355,58,Male,9,Technology,5532,Good,High,Average,1,Yes,4,Bachelor’s Degree,Divorced,1,Mid,Medium,19,Yes,No,No,Good,Medium,Stayed
+286,38941,55,Male,34,Technology,8673,Fair,High,Average,2,No,97,Bachelor’s Degree,Single,0,Mid,Large,86,No,No,No,Poor,Low,Left
+287,69899,38,Female,14,Education,3891,Excellent,Low,Average,2,Yes,82,Bachelor’s Degree,Married,3,Mid,Medium,75,Yes,No,No,Good,Low,Stayed
+288,24472,27,Male,14,Media,6029,Excellent,Very High,Average,2,No,60,Associate Degree,Divorced,1,Mid,Small,74,Yes,No,No,Good,Medium,Stayed
+289,70945,22,Female,11,Education,4137,Fair,High,Below Average,1,Yes,19,High School,Single,3,Entry,Medium,83,No,No,No,Poor,Medium,Left
+290,4017,23,Male,2,Healthcare,8081,Excellent,Medium,High,0,No,81,Associate Degree,Married,0,Senior,Medium,52,No,No,No,Good,High,Stayed
+291,17833,29,Male,7,Finance,6932,Fair,Medium,High,3,No,44,High School,Married,1,Senior,Medium,17,Yes,No,No,Good,High,Stayed
+292,16312,57,Female,14,Education,5795,Good,High,High,3,No,3,Associate Degree,Married,6,Senior,Medium,83,No,No,Yes,Fair,Medium,Stayed
+293,55211,57,Male,47,Technology,9191,Good,Medium,High,0,No,19,Associate Degree,Married,4,Mid,Medium,114,No,No,No,Fair,Low,Stayed
+294,37898,46,Male,38,Healthcare,7244,Good,High,Average,0,Yes,48,PhD,Married,3,Mid,Small,46,No,No,Yes,Poor,Low,Stayed
+295,29564,42,Male,6,Technology,8405,Good,High,Average,1,No,55,Master’s Degree,Single,1,Mid,Medium,8,No,No,No,Poor,High,Left
+296,37402,45,Male,31,Media,4968,Fair,High,Average,4,Yes,99,High School,Divorced,0,Entry,Small,92,No,No,Yes,Good,Low,Left
+297,20371,36,Female,23,Technology,10442,Poor,High,Average,0,No,47,High School,Single,1,Senior,Medium,30,No,No,No,Good,Medium,Stayed
+298,33010,26,Female,16,Finance,6605,Good,Medium,Average,2,No,70,Associate Degree,Married,2,Mid,Medium,46,No,No,No,Good,Low,Left
+299,29598,37,Female,9,Technology,10730,Good,High,Average,1,No,21,Master’s Degree,Married,0,Mid,Small,36,No,No,No,Poor,Low,Stayed
+300,16530,20,Female,6,Finance,8622,Fair,High,Average,0,Yes,73,Associate Degree,Single,4,Mid,Small,82,No,No,No,Good,High,Left
+301,2874,44,Female,36,Technology,7140,Poor,Very High,Average,0,No,1,Bachelor’s Degree,Married,2,Entry,Large,83,No,Yes,No,Poor,Low,Left
+302,59078,23,Female,9,Media,6125,Good,Low,Average,1,Yes,53,Bachelor’s Degree,Divorced,0,Mid,Medium,41,No,No,No,Good,Low,Left
+303,3232,28,Male,7,Finance,7655,Fair,High,Average,3,No,30,Associate Degree,Single,2,Mid,Small,14,No,Yes,No,Excellent,Medium,Stayed
+304,35125,48,Male,10,Finance,7049,Fair,Medium,High,1,No,38,Master’s Degree,Single,0,Senior,Small,31,No,No,No,Fair,High,Stayed
+305,57726,40,Female,8,Education,3752,Good,Medium,Average,0,Yes,78,Associate Degree,Divorced,0,Mid,Small,73,No,No,No,Good,Low,Left
+306,1504,46,Male,12,Finance,7931,Fair,High,Average,0,Yes,4,Bachelor’s Degree,Married,3,Mid,Medium,54,No,No,No,Excellent,Medium,Stayed
+307,32803,54,Female,41,Healthcare,6877,Good,Low,High,3,No,45,High School,Married,2,Mid,Medium,67,No,No,No,Poor,Medium,Stayed
+308,25430,47,Male,1,Technology,9605,Good,High,Average,0,No,69,High School,Single,0,Senior,Large,16,No,No,No,Fair,High,Left
+309,30097,38,Male,2,Education,4098,Good,Medium,Average,2,No,77,High School,Divorced,0,Mid,Medium,15,No,No,No,Excellent,Medium,Left
+310,70099,23,Female,9,Healthcare,6957,Good,Very High,Average,0,No,69,Master’s Degree,Married,2,Entry,Medium,81,No,No,No,Good,High,Stayed
+311,58293,46,Male,29,Healthcare,6468,Poor,Medium,Average,2,No,21,High School,Single,3,Mid,Medium,72,Yes,No,No,Good,Medium,Stayed
+312,18057,38,Male,14,Education,6299,Good,Medium,Average,2,No,53,Bachelor’s Degree,Single,0,Senior,Medium,63,No,No,No,Good,Low,Stayed
+313,50515,59,Male,15,Education,5154,Excellent,High,Average,0,No,49,PhD,Divorced,0,Senior,Medium,49,No,No,Yes,Poor,Very High,Stayed
+314,25446,39,Male,11,Education,5802,Fair,Very High,Average,0,Yes,17,Bachelor’s Degree,Married,1,Entry,Medium,73,No,Yes,Yes,Fair,Medium,Stayed
+315,20659,32,Female,16,Education,5329,Excellent,High,High,0,Yes,7,Bachelor’s Degree,Married,1,Mid,Small,49,No,No,Yes,Excellent,Low,Stayed
+316,62366,34,Male,2,Finance,11093,Good,Low,High,0,Yes,17,Associate Degree,Married,1,Senior,Medium,66,No,No,No,Good,Low,Left
+317,29186,24,Female,1,Healthcare,7256,Poor,High,Average,2,No,11,High School,Married,0,Mid,Small,61,No,No,No,Fair,High,Left
+318,34887,19,Male,7,Technology,8060,Poor,Medium,Average,0,No,20,Bachelor’s Degree,Divorced,1,Senior,Small,42,No,No,No,Good,High,Stayed
+319,2778,26,Male,16,Media,6033,Poor,High,Average,2,No,6,Bachelor’s Degree,Single,6,Entry,Medium,46,No,No,No,Fair,High,Left
+320,40241,31,Female,3,Technology,9216,Good,High,Average,0,Yes,98,Master’s Degree,Married,4,Entry,Medium,43,No,No,No,Fair,High,Left
+321,31345,44,Female,4,Finance,11515,Good,Low,Average,0,No,53,Associate Degree,Married,0,Senior,Large,54,No,No,No,Good,Low,Stayed
+322,1619,37,Male,8,Technology,7512,Fair,High,Average,0,No,50,Bachelor’s Degree,Single,0,Senior,Small,55,No,No,No,Good,Low,Stayed
+323,63805,30,Male,13,Healthcare,9321,Fair,Very High,Average,1,No,94,Associate Degree,Single,0,Entry,Small,51,No,No,No,Good,Low,Left
+324,44300,47,Female,4,Technology,8766,Excellent,Medium,Average,1,No,10,High School,Single,0,Senior,Large,70,No,No,Yes,Good,Low,Stayed
+325,74238,45,Male,33,Healthcare,9436,Fair,Low,Average,2,No,54,Bachelor’s Degree,Married,1,Entry,Small,97,Yes,No,Yes,Poor,Low,Stayed
+326,54879,42,Male,11,Media,5415,Good,Medium,Average,0,No,9,High School,Married,3,Entry,Large,52,Yes,No,No,Fair,Medium,Stayed
+327,45188,48,Female,18,Technology,8762,Fair,Very High,Average,0,No,54,Bachelor’s Degree,Single,4,Entry,Small,47,No,No,No,Good,High,Left
+328,22927,49,Female,29,Education,4453,Excellent,Medium,Below Average,0,Yes,87,Associate Degree,Married,4,Mid,Large,53,No,No,No,Fair,High,Stayed
+329,30456,20,Female,7,Education,4647,Excellent,Low,Average,0,Yes,13,Associate Degree,Single,1,Entry,Medium,15,No,No,No,Fair,High,Left
+330,11681,42,Male,26,Media,5890,Excellent,Very High,Average,2,No,7,Bachelor’s Degree,Married,0,Entry,Small,101,No,No,No,Good,High,Stayed
+331,65606,39,Female,6,Technology,9452,Good,High,Average,1,Yes,65,Master’s Degree,Married,1,Entry,Medium,8,No,No,Yes,Good,High,Stayed
+332,53038,18,Male,3,Healthcare,8548,Good,Very High,Average,0,Yes,30,Bachelor’s Degree,Single,1,Mid,Medium,58,No,No,Yes,Excellent,Medium,Left
+333,66282,46,Female,34,Education,4628,Good,High,Average,1,No,69,Master’s Degree,Married,3,Entry,Large,95,Yes,No,No,Good,Low,Stayed
+334,29104,38,Male,15,Finance,6841,Fair,Low,Average,0,No,82,Associate Degree,Married,2,Mid,Large,47,No,No,No,Good,High,Left
+335,9479,33,Female,18,Education,4285,Fair,High,Average,1,No,15,Master’s Degree,Married,0,Mid,Small,86,No,Yes,No,Poor,High,Left
+336,65550,31,Male,10,Finance,8351,Fair,High,Average,0,No,53,Bachelor’s Degree,Married,2,Entry,Large,28,No,No,No,Good,Medium,Stayed
+337,59722,29,Male,4,Healthcare,7419,Fair,Very High,Average,0,No,5,Associate Degree,Married,1,Mid,Medium,46,No,No,No,Fair,Low,Left
+338,58351,26,Female,3,Healthcare,7321,Good,High,Average,2,Yes,41,High School,Married,3,Mid,Small,77,No,No,No,Good,High,Stayed
+339,63606,29,Male,12,Technology,11368,Fair,Medium,Average,3,No,13,Master’s Degree,Married,2,Senior,Medium,43,No,No,No,Poor,Low,Stayed
+340,67095,19,Female,7,Education,4102,Excellent,High,Low,0,No,82,Bachelor’s Degree,Married,4,Entry,Medium,22,No,No,No,Good,High,Left
+341,9831,21,Male,3,Healthcare,9090,Poor,High,Average,0,No,44,Bachelor’s Degree,Single,1,Senior,Small,52,No,No,Yes,Good,Medium,Left
+342,5107,47,Male,19,Healthcare,7557,Good,Very High,Below Average,0,No,29,Master’s Degree,Married,0,Senior,Medium,79,No,No,No,Good,Low,Stayed
+343,48442,44,Male,17,Healthcare,7852,Good,Medium,Average,0,No,14,Associate Degree,Married,0,Mid,Medium,31,Yes,No,No,Good,Medium,Stayed
+344,62576,24,Female,6,Technology,7795,Poor,High,High,2,Yes,32,High School,Married,1,Entry,Large,72,No,No,No,Fair,Low,Stayed
+345,37299,50,Female,33,Technology,10508,Good,High,Average,0,Yes,12,Bachelor’s Degree,Single,4,Senior,Small,75,No,No,No,Poor,Low,Stayed
+346,50134,42,Male,30,Healthcare,9487,Excellent,Low,Average,0,No,43,Bachelor’s Degree,Single,1,Mid,Medium,81,No,No,No,Good,Low,Stayed
+347,6749,24,Female,4,Media,5353,Fair,Very High,Average,2,No,64,PhD,Single,4,Entry,Small,7,No,No,Yes,Fair,Low,Left
+348,43974,30,Female,19,Healthcare,7343,Good,High,High,0,Yes,20,High School,Married,0,Mid,Large,54,No,No,No,Good,Low,Stayed
+349,43610,33,Female,19,Technology,9173,Good,High,Average,0,Yes,70,High School,Married,1,Mid,Large,79,No,No,No,Good,Low,Stayed
+350,23244,31,Female,10,Healthcare,8528,Good,Very High,High,2,No,31,Associate Degree,Single,1,Mid,Medium,82,No,No,No,Excellent,Very High,Left
+351,27020,35,Female,4,Technology,10228,Poor,High,Average,0,No,49,High School,Single,1,Mid,Medium,11,No,No,No,Fair,Low,Left
+352,4388,53,Male,15,Education,4918,Good,High,Average,1,Yes,69,Associate Degree,Married,4,Mid,Medium,45,No,No,No,Good,Low,Left
+353,58856,28,Male,17,Education,5773,Good,High,Average,0,No,25,Bachelor’s Degree,Single,1,Mid,Large,79,No,No,No,Good,Medium,Left
+354,42687,19,Female,4,Education,2989,Fair,Very High,Average,3,Yes,79,PhD,Married,1,Senior,Medium,10,No,No,Yes,Good,High,Stayed
+355,68838,24,Female,7,Media,6606,Excellent,High,Average,1,No,83,Master’s Degree,Married,0,Senior,Medium,13,No,No,No,Good,Medium,Stayed
+356,70466,38,Male,8,Healthcare,7973,Fair,High,Low,0,Yes,38,Master’s Degree,Married,0,Mid,Medium,21,No,No,No,Good,High,Left
+357,50747,31,Female,15,Finance,7622,Fair,Very High,Average,0,No,98,Associate Degree,Married,0,Entry,Medium,69,Yes,No,No,Fair,Low,Left
+358,6702,32,Female,24,Technology,8848,Good,Very High,Average,1,No,61,High School,Single,3,Senior,Large,57,No,No,No,Good,Low,Left
+359,54325,32,Male,19,Technology,9337,Fair,Very High,Average,0,Yes,77,Associate Degree,Married,2,Entry,Large,92,No,No,No,Good,Medium,Left
+360,8417,48,Male,13,Healthcare,7175,Poor,High,Below Average,0,No,75,Associate Degree,Married,2,Mid,Medium,29,No,No,No,Fair,Low,Left
+361,72017,37,Female,11,Media,5869,Excellent,Medium,High,0,No,96,Associate Degree,Married,0,Entry,Large,42,No,No,No,Good,Low,Stayed
+362,57636,44,Female,18,Healthcare,8077,Fair,Very High,High,1,Yes,23,Bachelor’s Degree,Single,2,Entry,Small,50,Yes,No,No,Good,Low,Left
+363,58005,24,Male,8,Healthcare,7677,Fair,High,Average,1,No,5,High School,Divorced,3,Senior,Small,31,No,No,No,Fair,High,Left
+364,37679,51,Male,30,Healthcare,7340,Excellent,Very High,Average,1,No,21,Bachelor’s Degree,Married,4,Senior,Medium,84,No,No,No,Poor,High,Stayed
+365,28826,23,Female,5,Technology,7990,Excellent,High,High,1,No,44,Bachelor’s Degree,Single,0,Senior,Medium,66,Yes,No,Yes,Good,Low,Stayed
+366,1671,58,Male,2,Technology,8080,Poor,Very High,Average,0,No,85,Bachelor’s Degree,Married,0,Mid,Small,15,No,No,No,Good,High,Left
+367,40379,48,Female,35,Healthcare,8537,Good,Very High,High,0,Yes,57,Master’s Degree,Married,1,Entry,Medium,90,No,No,No,Good,High,Left
+368,37902,32,Male,22,Technology,10207,Fair,High,Average,2,No,50,Associate Degree,Married,2,Senior,Medium,72,No,No,No,Good,High,Stayed
+369,43721,28,Male,13,Finance,9098,Poor,High,Low,0,Yes,37,PhD,Single,2,Senior,Small,26,No,No,Yes,Poor,Low,Stayed
+370,74270,20,Male,7,Healthcare,7278,Fair,Low,Average,0,No,3,Master’s Degree,Single,0,Mid,Medium,84,No,No,No,Fair,Low,Left
+371,17438,52,Male,42,Technology,8743,Good,High,High,4,Yes,88,Master’s Degree,Married,1,Entry,Medium,80,No,No,No,Fair,High,Stayed
+372,53940,24,Female,3,Technology,8904,Poor,High,Average,1,No,67,Associate Degree,Divorced,4,Mid,Small,73,Yes,No,No,Good,Medium,Stayed
+373,34958,34,Male,11,Healthcare,9518,Fair,High,Average,0,No,99,Bachelor’s Degree,Married,2,Senior,Medium,75,Yes,No,No,Good,Medium,Stayed
+374,34421,57,Male,37,Healthcare,6831,Excellent,Very High,Below Average,0,No,78,High School,Married,3,Entry,Medium,93,No,No,Yes,Good,Medium,Left
+375,52120,53,Male,28,Education,5721,Good,High,Average,0,No,14,PhD,Married,3,Mid,Large,84,No,No,No,Poor,High,Stayed
+376,71167,24,Male,1,Media,6062,Fair,Very High,High,0,Yes,11,Master’s Degree,Divorced,3,Entry,Medium,45,No,No,No,Good,High,Left
+377,4566,48,Male,4,Education,4571,Poor,High,Low,4,No,29,High School,Married,4,Senior,Medium,25,No,No,Yes,Fair,Low,Stayed
+378,73165,42,Male,5,Media,5704,Fair,Medium,High,2,Yes,92,High School,Married,3,Entry,Small,11,No,No,No,Good,Very High,Left
+379,41136,19,Male,4,Technology,10346,Good,Very High,Below Average,0,No,65,High School,Single,0,Senior,Large,53,No,No,No,Fair,High,Left
+380,713,19,Male,9,Technology,9210,Fair,Medium,Low,0,No,60,Associate Degree,Married,0,Mid,Medium,14,No,No,No,Fair,Low,Stayed
+381,22380,54,Male,2,Finance,7114,Fair,Very High,Average,1,No,26,Associate Degree,Married,1,Mid,Medium,28,No,No,No,Poor,Low,Left
+382,37553,25,Female,5,Finance,9146,Excellent,Medium,Average,1,No,75,Associate Degree,Divorced,0,Mid,Large,25,No,No,No,Good,Low,Stayed
+383,55874,31,Female,2,Technology,9197,Fair,High,Below Average,0,No,40,Associate Degree,Single,0,Mid,Medium,75,No,No,No,Good,Low,Left
+384,47635,25,Male,3,Technology,8882,Fair,Very High,Average,1,No,13,Bachelor’s Degree,Married,1,Entry,Large,52,Yes,No,No,Fair,High,Left
+385,49049,49,Male,14,Education,3828,Fair,High,High,0,No,61,Associate Degree,Single,3,Entry,Medium,52,Yes,No,No,Excellent,Low,Left
+386,2938,22,Male,10,Technology,9398,Good,High,Low,2,Yes,54,Master’s Degree,Divorced,1,Senior,Large,42,No,No,No,Poor,Medium,Left
+387,46092,24,Female,14,Finance,15495,Poor,Low,Average,2,Yes,9,High School,Married,4,Mid,Medium,73,No,No,No,Good,Low,Left
+388,53280,32,Female,12,Education,4506,Good,High,High,1,Yes,61,High School,Single,1,Mid,Small,75,No,No,No,Excellent,High,Left
+389,34591,57,Male,38,Technology,8455,Good,High,Average,0,No,26,PhD,Married,0,Mid,Small,48,No,Yes,No,Good,High,Stayed
+390,44870,49,Male,39,Technology,7194,Fair,High,Average,0,Yes,98,Bachelor’s Degree,Married,1,Entry,Small,65,No,Yes,No,Good,Low,Left
+391,3983,43,Female,20,Finance,8848,Good,High,Average,1,No,26,Master’s Degree,Single,0,Entry,Medium,92,No,No,No,Fair,High,Left
+392,73796,27,Female,11,Finance,9454,Poor,Very High,Below Average,2,No,47,High School,Single,0,Entry,Medium,33,No,No,Yes,Good,High,Left
+393,58435,42,Female,29,Healthcare,10568,Poor,Low,Average,0,Yes,89,Master’s Degree,Married,1,Entry,Small,74,No,No,No,Good,Medium,Left
+394,52870,42,Male,9,Healthcare,8592,Good,Medium,Average,0,Yes,55,High School,Single,0,Entry,Medium,80,No,No,No,Poor,Medium,Left
+395,65694,36,Female,7,Education,2075,Good,High,Below Average,2,Yes,82,Bachelor’s Degree,Single,3,Mid,Small,9,No,No,No,Good,High,Left
+396,61008,38,Female,3,Education,3775,Excellent,Very High,Average,0,No,34,Associate Degree,Single,1,Mid,Large,21,No,No,No,Fair,High,Stayed
+397,29773,33,Male,7,Technology,10114,Fair,High,High,0,No,53,PhD,Divorced,1,Entry,Medium,14,No,No,No,Good,Low,Left
+398,29910,39,Male,10,Media,6612,Fair,Medium,Below Average,3,No,51,Associate Degree,Married,1,Mid,Large,21,No,No,No,Good,Medium,Left
+399,49862,23,Female,1,Healthcare,6623,Fair,High,Average,0,No,38,Associate Degree,Married,0,Senior,Small,54,No,No,Yes,Poor,Medium,Left
+400,46795,52,Female,17,Finance,6507,Fair,High,Average,0,Yes,27,Associate Degree,Single,1,Entry,Small,37,No,No,No,Good,Low,Left
+401,44795,53,Male,15,Technology,9512,Fair,Medium,Average,1,Yes,50,Associate Degree,Divorced,0,Entry,Large,42,No,No,No,Good,Medium,Left
+402,5069,37,Male,29,Education,3620,Fair,High,Average,0,No,50,Master’s Degree,Divorced,1,Senior,Medium,79,No,No,No,Good,Medium,Stayed
+403,32775,59,Female,36,Education,4113,Poor,High,High,0,Yes,48,High School,Married,4,Mid,Medium,41,No,No,Yes,Fair,Medium,Left
+404,52838,22,Female,4,Finance,6795,Good,High,Average,0,No,59,Associate Degree,Married,4,Entry,Medium,79,No,No,No,Excellent,Low,Stayed
+405,41695,22,Male,2,Media,6093,Fair,High,Average,1,Yes,26,Master’s Degree,Divorced,3,Entry,Medium,44,No,No,No,Good,High,Stayed
+406,40596,34,Male,13,Finance,9017,Fair,High,High,1,No,27,Bachelor’s Degree,Single,2,Mid,Large,86,No,No,No,Poor,Low,Stayed
+407,19737,40,Female,22,Technology,9203,Good,Medium,Average,2,No,70,Master’s Degree,Married,1,Mid,Large,44,Yes,No,No,Poor,High,Stayed
+408,62731,28,Female,1,Healthcare,9910,Excellent,High,Average,0,Yes,3,Master’s Degree,Single,2,Mid,Small,76,No,No,No,Fair,Low,Left
+409,27238,29,Female,20,Healthcare,5964,Excellent,Very High,Low,3,No,24,High School,Divorced,1,Entry,Large,33,No,No,Yes,Fair,Low,Stayed
+410,38308,47,Male,25,Media,5673,Fair,High,Low,2,Yes,76,Master’s Degree,Divorced,2,Mid,Large,91,Yes,No,No,Excellent,Low,Left
+411,71715,56,Female,31,Media,4968,Good,Very High,Average,1,No,28,Bachelor’s Degree,Married,4,Mid,Small,98,No,No,No,Good,High,Stayed
+412,18356,28,Male,9,Education,5217,Good,High,Average,2,No,70,Bachelor’s Degree,Single,0,Entry,Large,68,Yes,No,No,Good,Low,Left
+413,7578,22,Male,7,Technology,8822,Fair,Very High,Average,1,No,33,Associate Degree,Married,0,Mid,Small,31,No,No,Yes,Excellent,Low,Stayed
+414,47189,30,Male,8,Healthcare,9820,Fair,Medium,Below Average,0,No,59,High School,Married,0,Entry,Small,64,No,No,No,Good,Low,Left
+415,2759,24,Female,8,Education,6427,Excellent,Low,High,0,No,10,Master’s Degree,Single,1,Mid,Small,85,No,No,No,Good,High,Stayed
+416,7636,33,Female,21,Education,3739,Good,High,Below Average,2,No,50,Associate Degree,Divorced,3,Entry,Medium,29,No,No,No,Good,High,Left
+417,39487,25,Female,4,Healthcare,8322,Fair,High,High,3,Yes,38,Bachelor’s Degree,Single,4,Mid,Medium,74,No,Yes,No,Good,Very High,Left
+418,12430,29,Female,16,Education,5682,Good,High,Average,2,No,33,Associate Degree,Single,0,Mid,Medium,19,No,Yes,No,Good,High,Left
+419,56688,26,Male,3,Media,4249,Good,High,High,0,No,26,Bachelor’s Degree,Single,3,Mid,Medium,47,Yes,No,No,Good,Medium,Left
+420,68130,19,Female,5,Media,5971,Fair,High,Low,0,No,52,High School,Married,2,Mid,Medium,30,No,No,No,Poor,Medium,Left
+421,20291,19,Female,6,Healthcare,7571,Poor,Low,Average,0,No,57,Bachelor’s Degree,Divorced,1,Mid,Large,83,No,No,No,Fair,Low,Left
+422,36253,20,Female,12,Media,7061,Good,High,High,1,No,15,Associate Degree,Single,0,Mid,Medium,38,Yes,No,Yes,Fair,High,Stayed
+423,21617,42,Male,16,Finance,6061,Poor,High,Average,1,No,5,High School,Married,0,Mid,Medium,65,No,Yes,No,Good,Low,Stayed
+424,39832,51,Male,27,Education,4506,Good,High,Average,1,Yes,45,Bachelor’s Degree,Divorced,1,Mid,Large,62,No,No,No,Good,Low,Stayed
+425,61025,22,Male,7,Media,5754,Good,Medium,Average,0,No,80,High School,Married,0,Mid,Medium,70,No,No,No,Poor,Low,Left
+426,51893,53,Male,39,Finance,8157,Good,High,Below Average,2,Yes,72,Associate Degree,Married,5,Mid,Small,73,No,No,No,Poor,Low,Stayed
+427,1742,29,Female,12,Education,3900,Fair,High,Average,1,No,12,High School,Single,2,Senior,Medium,87,No,No,No,Fair,Medium,Left
+428,50440,21,Male,3,Healthcare,8722,Excellent,High,Average,0,Yes,61,Associate Degree,Single,1,Mid,Large,12,No,No,No,Excellent,Medium,Left
+429,54005,21,Female,10,Healthcare,6038,Good,Very High,High,0,No,52,Associate Degree,Married,3,Entry,Large,41,No,No,No,Good,High,Left
+430,59180,56,Male,14,Media,5686,Good,High,Average,2,No,56,High School,Married,0,Senior,Medium,78,No,No,Yes,Fair,Medium,Stayed
+431,46946,31,Male,6,Education,3797,Fair,Low,Average,2,No,44,Associate Degree,Single,0,Entry,Medium,68,Yes,No,No,Good,Low,Left
+432,18882,29,Female,15,Media,5900,Good,Medium,Average,0,Yes,97,Bachelor’s Degree,Married,1,Mid,Medium,35,No,No,No,Fair,High,Stayed
+433,44216,45,Male,14,Healthcare,7612,Fair,High,Average,0,No,58,Associate Degree,Single,0,Entry,Medium,67,No,No,No,Good,Low,Left
+434,22360,22,Male,7,Media,4933,Excellent,High,High,1,Yes,76,Bachelor’s Degree,Single,6,Mid,Medium,57,No,No,No,Fair,High,Left
+435,8218,26,Male,2,Education,4432,Good,Very High,High,1,No,88,Bachelor’s Degree,Single,0,Mid,Large,65,No,No,No,Poor,Medium,Left
+436,58615,32,Male,13,Healthcare,6960,Good,Low,High,0,Yes,43,Bachelor’s Degree,Single,1,Mid,Small,68,No,No,Yes,Poor,Medium,Stayed
+437,69176,55,Male,39,Technology,8040,Excellent,High,Average,2,Yes,94,Bachelor’s Degree,Married,1,Entry,Large,114,No,No,No,Fair,Low,Stayed
+438,4208,50,Female,24,Healthcare,8475,Poor,High,Average,2,No,30,Master’s Degree,Divorced,3,Mid,Medium,80,No,No,No,Excellent,High,Left
+439,42559,19,Female,3,Technology,11944,Fair,High,High,1,No,83,High School,Single,5,Senior,Medium,70,Yes,No,No,Excellent,Low,Stayed
+440,9283,56,Female,4,Healthcare,10616,Fair,Very High,Average,0,Yes,4,High School,Single,0,Entry,Medium,17,No,No,Yes,Excellent,High,Left
+441,22828,55,Male,16,Media,5572,Good,High,Average,0,No,52,Master’s Degree,Single,1,Entry,Medium,80,No,No,No,Good,Low,Stayed
+442,30539,18,Female,4,Technology,8931,Fair,High,High,0,No,10,Bachelor’s Degree,Divorced,0,Senior,Small,58,No,No,No,Good,Medium,Left
+443,4912,57,Female,17,Finance,8591,Fair,Low,Below Average,1,No,78,PhD,Single,6,Mid,Medium,50,No,No,No,Good,Very High,Stayed
+444,57755,27,Female,8,Technology,10670,Fair,Very High,Average,0,Yes,94,Master’s Degree,Married,3,Entry,Small,11,No,No,No,Good,Medium,Left
+445,69926,25,Male,8,Technology,7054,Fair,Medium,Average,0,No,15,Associate Degree,Divorced,0,Mid,Small,80,Yes,No,No,Good,Low,Stayed
+446,56729,38,Female,3,Media,6553,Good,High,Average,1,Yes,94,Bachelor’s Degree,Married,4,Mid,Large,18,No,No,No,Fair,Very High,Stayed
+447,58212,31,Female,11,Healthcare,8320,Good,High,Below Average,0,Yes,8,PhD,Married,6,Entry,Medium,61,Yes,No,No,Good,Very High,Stayed
+448,24523,51,Male,22,Finance,8125,Poor,High,Average,1,No,27,Associate Degree,Married,1,Mid,Small,66,Yes,No,No,Poor,High,Left
+449,69159,40,Male,21,Healthcare,7479,Good,High,Average,0,No,70,PhD,Married,0,Mid,Large,81,No,Yes,No,Good,Low,Stayed
+450,8785,56,Male,4,Education,3401,Fair,Medium,Average,0,Yes,97,Master’s Degree,Single,3,Mid,Large,6,No,No,No,Good,Medium,Left
+451,64781,40,Male,1,Healthcare,6798,Fair,Very High,Average,2,No,20,Bachelor’s Degree,Divorced,0,Mid,Large,70,No,No,No,Excellent,Medium,Left
+452,16308,42,Male,16,Finance,10186,Good,High,Average,1,Yes,35,Associate Degree,Married,4,Mid,Small,88,No,No,No,Good,Low,Stayed
+453,42744,44,Male,1,Healthcare,8521,Good,Very High,Average,0,No,95,Associate Degree,Married,1,Entry,Medium,43,Yes,No,Yes,Poor,Medium,Stayed
+454,41600,23,Female,9,Education,3166,Good,High,Below Average,2,No,1,High School,Married,0,Entry,Medium,77,No,No,Yes,Good,Medium,Stayed
+455,51144,45,Male,11,Healthcare,9157,Fair,High,Average,0,No,26,Master’s Degree,Married,0,Mid,Large,74,No,No,Yes,Good,Low,Stayed
+456,52015,50,Female,23,Education,4806,Good,Low,High,0,No,7,High School,Married,0,Entry,Medium,25,No,No,No,Good,Medium,Left
+457,71157,48,Female,24,Finance,7447,Excellent,Medium,Average,0,No,98,Bachelor’s Degree,Married,4,Mid,Large,89,No,No,No,Good,Low,Stayed
+458,67517,52,Female,14,Healthcare,9327,Excellent,Very High,High,1,Yes,25,Associate Degree,Divorced,0,Entry,Large,32,No,No,No,Fair,Medium,Left
+459,5331,19,Female,1,Healthcare,8632,Excellent,Very High,Average,0,No,67,Bachelor’s Degree,Married,0,Mid,Medium,17,No,No,Yes,Good,Low,Stayed
+460,26539,49,Male,2,Media,5850,Good,High,High,0,No,57,Master’s Degree,Single,1,Entry,Medium,45,No,No,No,Poor,Low,Left
+461,25975,40,Male,6,Healthcare,8060,Fair,Medium,High,1,No,44,Associate Degree,Single,0,Mid,Medium,53,No,No,No,Good,Medium,Stayed
+462,1680,55,Male,5,Technology,11674,Poor,High,Low,0,Yes,2,Associate Degree,Married,3,Mid,Large,56,No,No,No,Excellent,Medium,Left
+463,21570,41,Male,5,Technology,6507,Good,High,High,0,No,24,Bachelor’s Degree,Married,2,Mid,Small,79,Yes,No,No,Poor,Low,Stayed
+464,49310,43,Male,29,Finance,9506,Fair,Low,Below Average,0,Yes,18,PhD,Divorced,0,Senior,Medium,57,Yes,No,No,Good,Low,Stayed
+465,2745,58,Female,48,Technology,8460,Good,High,Average,0,Yes,22,High School,Married,1,Mid,Small,74,No,No,No,Poor,Medium,Stayed
+466,52121,25,Male,15,Technology,5165,Good,Medium,Average,0,Yes,77,High School,Single,5,Mid,Large,36,No,No,Yes,Poor,Medium,Stayed
+467,23057,33,Female,11,Finance,7710,Excellent,Medium,Average,1,Yes,99,Bachelor’s Degree,Divorced,0,Senior,Medium,39,No,No,Yes,Fair,High,Stayed
+468,15293,34,Male,16,Technology,10100,Poor,High,Average,0,No,93,PhD,Single,2,Entry,Medium,54,No,No,No,Good,High,Left
+469,41481,36,Male,12,Healthcare,9258,Fair,Very High,Below Average,0,No,68,Bachelor’s Degree,Single,1,Entry,Small,63,No,No,No,Poor,Medium,Left
+470,55314,50,Female,34,Healthcare,7995,Poor,Very High,Below Average,0,No,98,Bachelor’s Degree,Single,3,Entry,Medium,80,Yes,No,No,Good,Low,Left
+471,39731,43,Female,12,Technology,8074,Good,High,Average,2,No,2,High School,Single,0,Senior,Small,62,No,No,No,Fair,Low,Stayed
+472,10709,45,Male,7,Education,4430,Excellent,Very High,Below Average,0,No,63,Associate Degree,Married,0,Mid,Large,11,No,No,No,Good,High,Stayed
+473,64492,36,Female,8,Finance,11475,Poor,Very High,Average,1,No,62,Master’s Degree,Married,4,Mid,Large,55,No,No,No,Good,Medium,Left
+474,41284,19,Female,4,Media,5581,Fair,Medium,Average,0,No,69,Master’s Degree,Married,1,Entry,Medium,26,No,No,No,Poor,Low,Left
+475,7714,29,Male,14,Finance,8056,Fair,High,High,2,Yes,71,Master’s Degree,Married,4,Entry,Medium,64,Yes,No,No,Fair,Medium,Stayed
+476,3086,55,Male,18,Education,4838,Excellent,Very High,Average,1,No,67,Associate Degree,Divorced,4,Entry,Small,19,No,No,No,Fair,High,Stayed
+477,46615,27,Female,11,Technology,10330,Good,High,Average,1,No,12,Bachelor’s Degree,Married,1,Mid,Medium,62,No,No,No,Good,Low,Stayed
+478,24172,18,Male,2,Healthcare,8564,Fair,High,Below Average,0,No,60,Bachelor’s Degree,Single,0,Entry,Medium,5,No,No,No,Excellent,High,Left
+479,28980,19,Male,6,Healthcare,6479,Fair,High,High,1,No,74,Bachelor’s Degree,Married,3,Entry,Small,21,No,No,No,Excellent,Medium,Left
+480,22612,45,Female,21,Technology,7841,Excellent,High,Average,1,No,88,Associate Degree,Married,4,Mid,Medium,76,No,No,No,Excellent,High,Left
+481,62389,25,Male,14,Finance,11795,Excellent,High,Average,0,Yes,52,Associate Degree,Single,1,Entry,Small,43,No,No,No,Fair,Medium,Left
+482,45111,52,Female,34,Technology,6670,Fair,Very High,Average,0,No,91,Associate Degree,Married,3,Mid,Medium,58,No,No,No,Good,Low,Left
+483,69193,40,Female,7,Technology,5853,Fair,Very High,Average,0,No,8,Associate Degree,Single,1,Entry,Small,85,No,No,No,Fair,High,Left
+484,46131,46,Female,29,Media,5852,Fair,Medium,Average,0,No,27,Master’s Degree,Single,1,Mid,Large,76,No,No,Yes,Fair,Medium,Stayed
+485,27466,18,Female,5,Technology,9046,Good,Low,High,1,No,98,High School,Married,4,Mid,Small,13,Yes,No,No,Poor,Very High,Stayed
+486,15082,39,Male,7,Finance,6991,Excellent,Low,Average,1,Yes,65,Bachelor’s Degree,Married,1,Entry,Small,84,No,No,No,Good,Medium,Stayed
+487,13381,46,Female,27,Healthcare,6497,Fair,High,Low,0,No,45,Associate Degree,Married,0,Mid,Small,102,No,No,No,Excellent,Low,Stayed
+488,72564,29,Female,19,Media,5983,Good,Medium,Low,1,No,89,Master’s Degree,Single,0,Mid,Large,60,No,No,No,Poor,Low,Left
+489,1062,42,Male,15,Media,5958,Fair,Very High,Average,1,No,78,Bachelor’s Degree,Single,0,Entry,Large,21,No,No,No,Good,Low,Left
+490,39167,51,Female,11,Technology,8832,Good,Medium,Average,1,No,70,Associate Degree,Married,3,Senior,Large,20,No,No,No,Good,Low,Stayed
+491,14944,23,Female,10,Media,6169,Good,Very High,Average,1,No,15,Associate Degree,Married,3,Entry,Medium,40,No,No,No,Good,Low,Left
+492,8672,26,Male,3,Technology,7529,Good,High,Average,0,No,20,Master’s Degree,Single,4,Entry,Small,28,No,No,No,Fair,Low,Left
+493,4776,32,Male,14,Media,5978,Good,High,Below Average,0,Yes,3,Bachelor’s Degree,Divorced,0,Mid,Small,80,No,No,No,Good,High,Left
+494,14724,54,Female,9,Media,5053,Fair,Very High,Below Average,2,Yes,11,High School,Married,3,Mid,Medium,84,Yes,No,No,Good,High,Stayed
+495,56051,29,Female,17,Healthcare,5620,Poor,Medium,Average,1,No,99,Associate Degree,Married,3,Entry,Small,30,No,No,No,Poor,Medium,Left
+496,38992,51,Male,3,Media,5417,Fair,Very High,High,0,No,79,Associate Degree,Single,0,Mid,Medium,51,Yes,Yes,No,Good,High,Left
+497,17650,23,Male,12,Finance,9166,Excellent,High,Average,2,Yes,43,Bachelor’s Degree,Married,1,Mid,Small,79,No,No,No,Fair,Medium,Left
+498,12049,36,Male,16,Finance,7608,Fair,Medium,High,3,Yes,2,Master’s Degree,Single,0,Entry,Small,49,No,No,No,Good,High,Stayed
+499,65061,44,Male,14,Technology,7526,Poor,Very High,Average,0,No,83,PhD,Divorced,2,Entry,Medium,82,No,No,No,Good,Very High,Left
